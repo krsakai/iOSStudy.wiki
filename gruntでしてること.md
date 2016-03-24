@@ -14,4 +14,4 @@ jsをminifyしてくれる。
 cssもminifyしてくれる。
 
 ### [[esDoc|https://github.com/esdoc/esdoc]]
-jsDocを[[ドキュメント化|http://web1.air-desgin.fsha:8082/job/REGI-flat/doclinks/2/]]してくれます。
+jsDocを[[ドキュメント化|http://web1.air-desgin.fsha:8082/view/restaurant-board/job/restaurant-board/doclinks/2/]]してくれます。
