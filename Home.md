@@ -1,4 +1,4 @@
-- [初期設定](../README.md)
+- [初期設定](../blob/master/README.md)
 - [[開発フロー]]
 - [[チュートリアル]]
   1. [[assets/view/画面名/index.html.ejs を作成する|画面定義ファイル]]
