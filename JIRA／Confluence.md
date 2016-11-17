@@ -3,6 +3,9 @@
     - `project = AIRRB AND status not in (解決済み, クローズ, リリース済み) ORDER BY key DESC`
 - [RB-FE 課題一覧](https://jira.misosiru.io/issues/?filter=26395)
     - `project = AIRRB AND component = FE AND status not in (解決済み, クローズ, リリース済み) ORDER BY key DESC`
+- [RB-FE FEチーム改善](https://jira.misosiru.io/issues/?filter=26631)
+    - `project = AIRRB AND component = FE AND status not in (解決済み, クローズ, リリース済み) AND labels = FEチーム改善 ORDER BY key DESC`
+
 
 ## Confluence
 - [AIRRB ホーム](https://wiki.misosiru.io/pages/viewpage.action?pageId=78818867)
