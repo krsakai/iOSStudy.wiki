@@ -1,22 +1,3 @@
-関連:[開発側の運用](https://wiki.misosiru.io/pages/viewpage.action?pageId=57662288)
-
-# Agenda
-
-- [master: 本番ブランチ](#master-本番ブランチ)
-- [hotfix/[YYYYMMDD]: 緊急対応ブランチ]
-- [release/[YYYYMMDD]: リリースブランチ]
-- [develop: 開発ブランチ]
-- [next/[YYYYMM]: 月次ブランチ]
-- [feature/[IssueKey]: 案件ブランチ]
-
-## master: 本番ブランチ
-## hotfix/[YYYYMMDD]: 緊急対応ブランチ
-## release/[YYYYMMDD]: リリースブランチ
-## develop: 開発ブランチ
-## next/[YYYYMM]: 月次ブランチ
-## feature/[IssueKey]: 案件ブランチ
-
-
 基本的に[開発側の運用](https://wiki.misosiru.io/pages/viewpage.action?pageId=57662288)に合わせますが、
 一部、ブランチ名を変更して運用します。
 
