@@ -3,11 +3,11 @@
 # Agenda
 
 - [master: 本番ブランチ](#master-本番ブランチ)
-- [hotfix/[YYYYMMDD]: 緊急対応ブランチ](#hotfixYYYYMMDD-緊急対応ブランチ)
-- [release/[YYYYMMDD]: リリースブランチ](#releaseYYYYMMDD-リリースブランチ)
+- [hotfix/[YYYYMMDD]: 緊急対応ブランチ](#hotfixyyyymmdd-緊急対応ブランチ)
+- [release/[YYYYMMDD]: リリースブランチ](#releaseyyyymmdd-リリースブランチ)
 - [develop: 開発ブランチ](#develop-開発ブランチ)
-- [next/[YYYYMM]: 月次ブランチ](#nextYYYYMM-月次ブランチ)
-- [feature/[IssueKey]: 案件ブランチ](#featureIssueKey-案件ブランチ)
+- [next/[YYYYMM]: 月次ブランチ](#nextyyyymmdd-月次ブランチ)
+- [feature/[IssueKey]: 案件ブランチ](#featureissuekey-案件ブランチ)
 
 ## master: 本番ブランチ
 ## hotfix/[YYYYMMDD]: 緊急対応ブランチ
