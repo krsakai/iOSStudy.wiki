@@ -6,7 +6,7 @@
 - [hotfix/[YYYYMMDD]: 緊急対応ブランチ](#hotfixyyyymmdd-緊急対応ブランチ)
 - [release/[YYYYMMDD]: リリースブランチ](#releaseyyyymmdd-リリースブランチ)
 - [develop: 開発ブランチ](#develop-開発ブランチ)
-- [next/[YYYYMM]: 月次ブランチ](#nextyyyymmdd-月次ブランチ)
+- [next/[YYYYMM]: 月次ブランチ](#nextyyyymm-月次ブランチ)
 - [feature/[IssueKey]: 案件ブランチ](#featureissuekey-案件ブランチ)
 
 ## master: 本番ブランチ
