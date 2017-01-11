@@ -1,72 +1,89 @@
-基本的に[開発側の運用](https://wiki.misosiru.io/pages/viewpage.action?pageId=57662288)に合わせますが、
-一部、ブランチ名を変更して運用します。
+関連:[サーバサイド側の運用フロー](https://wiki.misosiru.io/pages/viewpage.action?pageId=144231520)
 
-5種類のブランチとリリースタグを使用します。
-- 作業ブランチ (work/xxxxx)
-- 案件ブランチ (feature/Rxxx-xxxxx)
-- develop ブランチ
-- master ブランチ
-- hotfix ブランチ
-- リリースタグ
+# Agenda
 
-## 作業ブランチ
-何らかの変更を加える際は、まず作業ブランチを作成し、そのブランチに対してコミットを行います。  
-案件ブランチや develop、master ブランチに直接コミットを行なう事は禁止です。
+- [master: 本番ブランチ](#master-本番ブランチ)
+- [hotfix/[YYYYMMDD]: 緊急対応ブランチ](#hotfixyyyymmdd-緊急対応ブランチ)
+- [release/[YYYYMMDD]: リリースブランチ](#releaseyyyymmdd-リリースブランチ)
+- [develop: 開発ブランチ](#develop-開発ブランチ)
+- [next/[YYYYMMDD]: 月次ブランチ](#nextyyyymm-月次ブランチ)
+- [feature/[IssueKey]: 案件ブランチ](#featureissuekey-案件ブランチ)
+　
 
-作業ブランチは、案件に対する作業をする場合は該当する案件ブランチから、  
-緊急リリース対応や環境設定の変更などは hotfix ブランチから分岐して作成します。
+## master: 本番ブランチ
 
-ブランチ名は、`work/`の後に何の作業が含まれるものなのかがすぐにわかる**説明的な**名前を付けて下さい。
-
-```
-例:
-  顧客台帳のデザイン修正 → work/customerList_design
-  ボタンのサイズ変更 → work/buttonSize
-  ソート機能の実装 → work/sort
-  軽微なチケットに対応 → work/CORE-xxxxx
-```
-
-作業が終わったらリモートリポジトリに push して、分岐した feature や hotfix ブランチに対してプルリクエストを作成します。
-マージしたり、不要になったら速やかに削除して下さい。
-
-最初にリモートに push する際、分岐元のブランチが進んでいれば rebase した上で push しましょう。
-
-
-## 案件ブランチ
-案件毎に作成するブランチです。  
-案件に関わる作業ブランチは、このブランチから分岐してマージしていきます。  
-開発側のブランチ運用に合わせて、develop ブランチに対してプルリクエストを作成し、マージします。
-
-名前は `feature/` の後に[案件ID](https://wiki.misosiru.io/pages/viewpage.action?pageId=64729537)と内容がわかる**説明的な**名前を付けて下さい。
-```
-例:
-  feature/R003-scheduleView
-```
+本番にデプロイされるものが管理されているブランチです。
 
 :bulb: **誤って直接操作しないように、ローカルリポジトリからは消しておくと良いです**
 
+リリース後にリリースタグ release/[YYYYMMDD] を追加します。
 
-## develop ブランチ
-次にリリースされる状態のものが管理されているブランチです。  
-開発側の運用に合わせて下さい。
+詳しくは [[リリースフロー]] を参照してください。
+
+　
+
+## hotfix/[YYYYMMDD]: 緊急対応ブランチ
+
+本番デプロイ済のmasterに対して、緊急対応が必要になった際に利用するブランチです。
+
+- checkout 元 : upstream/master
+- merge 先    : upstream/master, upstream/develop
+
+　
+
+## release/[YYYYMMDD]: リリースブランチ
+
+リリース準備用のブランチです。ここでCHANGELOG等を確認します。変更がなければ upstream/master にしか merge されません。
+
+- checkout 元 : upstream/develop
+- merge 先 : upstream/master, upstream/develop
+
+　
+
+## develop: 開発ブランチ
+
+いつでもリリース出来る状態のものを管理するブランチです。
 
 :bulb: **誤って直接操作しないように、ローカルリポジトリからは消しておくと良いです**
 
+　
 
-## master ブランチ
-本番にデプロイされるものが管理されているブランチです。  
-開発側の運用に合わせて下さい。
+## next/[YYYYMMDD]: 月次ブランチ
 
-:bulb: **誤って直接操作しないように、ローカルリポジトリからは消しておくと良いです**
+月次リリース物を管理するブランチです。
 
+- checkout 元 : upstream/develop
+- merge 先 : upstream/develop
 
-## hotfix ブランチ
-master に対して緊急リリースが必要になった際に利用するブランチです。
-開発側の運用に合わせて下さい。
+常に最新の upstream/develop を追従させるために、変更が発生したら差分を取り込んでPRしてください。
 
+通常の `merge` コマンドの場合はマージコミットが作成されますが、分岐が複雑になり履歴が辿りにくくなるため、 `merge --squash` で取り込むと良いです。
 
-## リリースタグ
-本番向けにリリースしたコミットに対して付与するタグです。  
-開発側の運用に合わせて下さい。
+```
+git merge --squash upstream/develop
+```
 
-名前は `release/` の後に日付などを付けます。
+　
+
+## feature/[IssueKey]: 案件ブランチ
+
+機能追加や改善の開発を行うブランチです。各担当者がforkしたリポジトリで作成してください。
+
+- checkout 元 : upstream/develop, upstream/next/[YYYYMMDD]
+- merge 先 : upstream/develop, upstream/next/[YYYYMMDD]
+
+checkout 元のブランチを常に追従させてください。
+
+月次ブランチ同様でも良いですが、origin にあるはずなので `pull --rebase` で checkout 元を付け替えると良いです。
+
+```
+git pull --rebase upstream develop
+```
+
+PRレビューが終了したら、 `rebase -i` でコミットを1つにまとめてから merge してください。
+
+```
+git fetch -p upstream
+git rebase -i upstream develop
+git push -f origin feature/[IssueKey]
+```
