@@ -110,6 +110,6 @@ git checkout -b feature/[IssueKey]
 git push origin feature/[IssueKey]
 ```
 
-コンフリクト解決済 && コードレビュー済 && コミットが1つだけ の feature/[IssueKey] が origin に作成されます。
+コンフリクト解決済 && コードレビュー済 && コミットが1つだけ の `feature/[IssueKey]` が origin に作成されます。
 
-これを next/[YYYYMMDD] に PRすれば、大量のマージコミットログでのCHANGELOG汚染を防ぐことが出来ます。
+これを `next/[YYYYMMDD]` に PRすれば、大量のマージコミットログでの CHANGELOG の汚染を防ぐことが出来ます。
