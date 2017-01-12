@@ -87,3 +87,28 @@ git fetch -p upstream
 git rebase -i upstream develop
 git push -f origin feature/[IssueKey]
 ```
+
+　
+
+### 大玉案件ブランチ
+
+複数のPRを集めるため、 `feature/[IssueKey]` を `upstream` 上に一時的に作成することがあります。
+
+大玉案件ブランチ を 月次ブランチ に merge したい時は、 `git diff` と `patch` で origin に まとめてから PR するようにしてください。
+
+```
+git checkout feature/[IssueKey]
+git merge --squash next/[YYYYMMDD]
+git diff next/[YYYYMMDD] > diff.path
+git checkout next/[YYYYMMDD]
+patch -p1 < diff.patch
+rm diff.path
+git add .
+git commit
+git checkout -b feature/[IssueKey]
+git push origin feature/[IssueKey]
+```
+
+コンフリクト解決済 && コードレビュー済 && コミットが1つだけ の feature/[IssueKey] が origin に作成されます。
+
+これを next/[YYYYMMDD] に PRすれば、大量のマージコミットログでのCHANGELOG汚染を防ぐことが出来ます。
