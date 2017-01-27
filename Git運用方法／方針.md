@@ -56,10 +56,13 @@
 - checkout 元 : upstream/develop
 - merge 先 : upstream/develop
 
-常に最新の upstream/develop を追従させるために、変更が発生したら差分を取り込んでPRしてください。
+upstream/develop に変更が発生し、追従が必要になった時は差分を取り込んでPRしてください。
 
-通常の `merge` コマンドの場合はマージコミットが作成されますが、分岐が複雑になり履歴が辿りにくくなるため、 `merge --squash` で取り込むと良いです。
+```
+git merge upstream/develop
+```
 
+通常の `merge` コマンドの場合はマージコミットが作成されますが、分岐が複雑になり履歴が辿りにくくなるため、 `merge --squash` で取り込む方法もあります。
 ```
 git merge --squash upstream/develop
 ```
@@ -85,7 +88,7 @@ PRレビューが終了したら、 `rebase -i` でコミットを1つにまと�
 
 ```
 git fetch -p upstream
-git rebase -i upstream develop
+git rebase -i upstream/develop
 git push -f origin feature/[IssueKey]
 ```
 
