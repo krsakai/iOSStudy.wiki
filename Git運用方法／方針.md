@@ -62,12 +62,12 @@ upstream/develop に変更が発生し、追従が必要になった時は差分
 ```
 git merge upstream/develop
 ```
-
+<!--
 通常の `merge` コマンドの場合はマージコミットが作成されますが、分岐が複雑になり履歴が辿りにくくなるため、 `merge --squash` で取り込む方法もあります。
 ```
 git merge --squash upstream/develop
 ```
-
+-->
 　
 
 ## feature/[IssueKey]: 案件ブランチ
