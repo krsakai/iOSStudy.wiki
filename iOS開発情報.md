@@ -1,8 +1,8 @@
 ### Apple Developer Information
 - [開発ガイドライン（トップページ）](https://developer.apple.com/jp/support/terms/)
 - [開発環境について（Xcode/Swift）](https://developer.apple.com/jp/swift/resources/)
-- [Xcode Change Log](https://developer.apple.com/documentation/xcode-release-notes)
-- [Swift Change Log](https://github.com/apple/swift/blob/main/CHANGELOG.md)
+- [Xcode変更履歴](https://developer.apple.com/documentation/xcode-release-notes)
+- [Swift変更履歴](https://github.com/apple/swift/blob/main/CHANGELOG.md)
 - [Xcode/Swift対応表](https://qiita.com/uhooi/items/b16c0959aa6e3caf5426)
 - [開発API一覧](https://developer.apple.com/documentation/technologies)
 - [開発最新ニュース](https://developer.apple.com/jp/news/)
