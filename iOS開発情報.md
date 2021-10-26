@@ -8,14 +8,14 @@
 - [開発最新ニュース](https://developer.apple.com/jp/news/)
 
 ### WWDC Developer New Information
-- [WWDC 21](https://developer.apple.com/videos/wwdc2021/)
-- [WWDC 20](https://developer.apple.com/videos/wwdc2020/)
-- [WWDC 19](https://developer.apple.com/videos/wwdc2019/)
-- [WWDC 18](https://developer.apple.com/videos/wwdc2018/)
-- [WWDC 17](https://developer.apple.com/videos/wwdc2017/)
-- [WWDC 16](https://developer.apple.com/videos/wwdc2016/)
-- [WWDC 15](https://developer.apple.com/videos/wwdc2015/)
-- [WWDC 14](https://developer.apple.com/videos/wwdc2014/)
+- [WWDC 2021](https://developer.apple.com/videos/wwdc2021/)
+- [WWDC 2020](https://developer.apple.com/videos/wwdc2020/)
+- [WWDC 2019](https://developer.apple.com/videos/wwdc2019/)
+- [WWDC 2018](https://developer.apple.com/videos/wwdc2018/)
+- [WWDC 2017](https://developer.apple.com/videos/wwdc2017/)
+- [WWDC 2016](https://developer.apple.com/videos/wwdc2016/)
+- [WWDC 2015](https://developer.apple.com/videos/wwdc2015/)
+- [WWDC 2014](https://developer.apple.com/videos/wwdc2014/)
 
 ### iOSDC（国内）
 - [iOSDC 2021](https://iosdc.jp/2021/)
